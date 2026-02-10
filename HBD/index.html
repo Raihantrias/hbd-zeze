@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🎂 Happy Birthday Zeze! 🎂</title>
+    <meta name="description" content="Selamat Ulang Tahun Zeze! Halaman ucapan spesial untukmu.">
+
+    <!-- Mobile App Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#f472b6">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Landing / Intro Screen (Slide 0) -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-content">
+            <div class="gift-box" id="gift-box">
+                <div class="gift-lid">
+                    <div class="gift-bow"></div>
+                </div>
+                <div class="gift-body"></div>
+            </div>
+            <h2 class="intro-subtitle">Ada sesuatu spesial untukmu...</h2>
+            <button class="open-btn" id="open-btn">
+                <span>🎁</span> Buka Hadiah
+            </button>
+        </div>
+        <div class="floating-emojis">
+            <span class="float-emoji" style="--delay: 0s; --x: 10%">🎈</span>
+            <span class="float-emoji" style="--delay: 1s; --x: 25%">🎀</span>
+            <span class="float-emoji" style="--delay: 2s; --x: 40%">⭐</span>
+            <span class="float-emoji" style="--delay: 0.5s; --x: 55%">🎊</span>
+            <span class="float-emoji" style="--delay: 1.5s; --x: 70%">🎂</span>
+            <span class="float-emoji" style="--delay: 2.5s; --x: 85%">💖</span>
+            <span class="float-emoji" style="--delay: 3s; --x: 15%">🌟</span>
+            <span class="float-emoji" style="--delay: 0.8s; --x: 90%">🎉</span>
+        </div>
+    </div>
+
+    <!-- Main Birthday Content -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Confetti Canvas -->
+        <canvas id="confetti-canvas"></canvas>
+
+        <!-- Slide Indicator Dots -->
+        <div class="slide-dots" id="slide-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-wrapper" id="slides-wrapper">
+
+            <!-- SLIDE 1: Hero Section -->
+            <section class="slide active" data-slide="0">
+                <div class="slide-content">
+                    <div class="hero-bg-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                    <div class="hero-inner">
+                        <div class="birthday-badge">
+                            <span>🎂</span>
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="title-line title-line-1">Happy</span>
+                            <span class="title-line title-line-2">Birthday</span>
+                        </h1>
+                        <div class="hero-name-wrapper">
+                            <h2 class="hero-name">Zeze</h2>
+                            <div class="name-sparkles">
+                                <span class="sparkle" style="--i:0">✨</span>
+                                <span class="sparkle" style="--i:1">✨</span>
+                                <span class="sparkle" style="--i:2">✨</span>
+                                <span class="sparkle" style="--i:3">✨</span>
+                            </div>
+                        </div>
+                        <div class="hero-photo-frame">
+                            <!-- GANTI FOTO: Ubah src di bawah ini dengan path foto Zeze -->
+                            <img src="photos/foto1.jpg" alt="Foto Zeze" class="hero-photo" id="hero-photo"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23f8b4d9%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2260%22>📸</text></svg>'">
+                        </div>
+                        <p class="hero-date">🎉 Hari Spesialmu! 🎉</p>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn next-btn" onclick="goToSlide(1)">Selanjutnya ➜</button>
+                </div>
+            </section>
+
+            <!-- SLIDE 2: Message Section -->
+            <section class="slide" data-slide="1">
+                <div class="slide-content">
+                    <div class="message-card animate">
+                        <div class="card-decoration card-deco-left">🌸</div>
+                        <div class="card-decoration card-deco-right">🌸</div>
+                        <h3 class="message-title">To my friend level 2 zeze 💕</h3>
+                        <p class="message-text">
+                            Selamat ulang tahun, <strong>zeze</strong>! 🎂<br><br>
+                            Semoga di hari yang istimewa ini, semua impian dan harapanmu terwujud.
+                            zee jangan keras keras yaa ke diri sendiri always remember no matter how busy you are
+                            don't forget to rest well,eat well and don't get sick.kalau ada apa apa cerita aja zee
+                            nanti, aku senang ketika km cerita ke aku entah apapun ituh dan senang ketika
+                            mendengarkan suara km zee 💖<br><br>
+                            Semoga panjang umur, sehat selalu, dan bahagia selamanya.
+                            SEMANGATT YAA ngejalanin hari harinya dan aku selalu
+                            bangga pada setiap langkah dan hal hal kecil yg km lakukan 🌟<br><br>
+                            <em>— Dari temanmu yang sayang kamu 💝</em>
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn prev-btn" onclick="goToSlide(0)">⬅ Kembali</button>
+                    <button class="nav-btn next-btn" onclick="goToSlide(2)">Selanjutnya ➜</button>
+                </div>
+            </section>
+
+            <!-- SLIDE 3: Photo Gallery Section -->
+            <section class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h3 class="section-title">
+                        <span class="title-emoji">📸</span>
+                        Momen and photos
+                        <span class="title-emoji">📸</span>
+                    </h3>
+                    <div class="gallery-grid">
+                        <!-- GANTI FOTO: Ubah src dengan foto-foto kenangan bersama Zeze -->
+                        <div class="gallery-item animate" data-caption="sinyalku 4G, hatiku 4U">
+                            <img src="photos/foto2.jpg" alt="Kenangan 1"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23c4b5fd%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 2</text></svg>'">
+                        </div>
+                        <div class="gallery-item animate" data-caption="ini apa kok cantik banget">
+                            <img src="photos/foto3.jpg" alt="Kenangan 2"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23fbcfe8%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 3</text></svg>'">
+                        </div>
+                        <div class="gallery-item animate" data-caption="gmau weekend maunya with you till the end">
+                            <img src="photos/foto4.jpg" alt="Kenangan 3"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23a7f3d0%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 4</text></svg>'">
+                        </div>
+                        <div class="gallery-item animate" data-caption="info menu yg menunya menua bersamamu">
+                            <img src="photos/foto5.jpg" alt="Kenangan 4"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23fdba74%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 5</text></svg>'">
+                        </div>
+                        <div class="gallery-item animate" data-caption="ikan hiu ikan cucut,you're so cute">
+                            <img src="photos/foto6.jpg" alt="Kenangan 5"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%2393c5fd%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 6</text></svg>'">
+                        </div>
+                        <div class="gallery-item animate"
+                            data-caption="semanis manis nya martabak manis,lebih manisan kamu">
+                            <img src="photos/foto7.jpg" alt="Kenangan 6"
+                                onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect fill=%22%23fca5a5%22 width=%22400%22 height=%22400%22/><text x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 font-size=%2240%22>Foto 7</text></svg>'">
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn prev-btn" onclick="goToSlide(1)">⬅ Kembali</button>
+                    <button class="nav-btn next-btn" onclick="goToSlide(3)">Selanjutnya ➜</button>
+                </div>
+            </section>
+
+            <!-- SLIDE 4: Wishes Section -->
+            <section class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h3 class="section-title">
+                        <span class="title-emoji">🎯</span>
+                        Harapan & Doa Untukmu
+                        <span class="title-emoji">🎯</span>
+                    </h3>
+                    <div class="wishes-cards">
+                        <div class="wish-card animate" style="--accent: #f472b6">
+                            <span class="wish-icon">💖</span>
+                            <p>Semoga sehat selalu dan diberkahi kebahagiaan tanpa henti</p>
+                        </div>
+                        <div class="wish-card animate" style="--accent: #a78bfa">
+                            <span class="wish-icon">🌟</span>
+                            <p>Semoga semua cita-cita dan impianmu tercapai</p>
+                        </div>
+                        <div class="wish-card animate" style="--accent: #34d399">
+                            <span class="wish-icon">🎓</span>
+                            <p>Semoga sukses dalam segala hal yang kamu kerjakan</p>
+                        </div>
+                        <div class="wish-card animate" style="--accent: #fbbf24">
+                            <span class="wish-icon">😊</span>
+                            <p>Semoga selalu dikelilingi orang-orang yang menyayangimu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn prev-btn" onclick="goToSlide(2)">⬅ Kembali</button>
+                    <button class="nav-btn next-btn" onclick="goToSlide(4)">Selanjutnya ➜</button>
+                </div>
+            </section>
+
+            <!-- SLIDE 5: Candle + Footer Section -->
+            <section class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h3 class="section-title">
+                        <span class="title-emoji">🕯️</span>
+                        Tiup Lilinnya!
+                        <span class="title-emoji">🕯️</span>
+                    </h3>
+                    <div class="cake-container" id="cake-container">
+                        <div class="candle" id="candle">
+                            <div class="flame" id="flame">
+                                <div class="flame-inner"></div>
+                            </div>
+                            <div class="candle-body"></div>
+                        </div>
+                        <div class="cake">
+                            <div class="cake-top"></div>
+                            <div class="cake-middle"></div>
+                            <div class="cake-bottom"></div>
+                            <div class="cake-plate"></div>
+                        </div>
+                    </div>
+                    <button class="blow-btn" id="blow-btn">🌬️ Tiup Lilin</button>
+                    <p class="blow-text" id="blow-text">Klik untuk tiup lilinnya dan buat harapan! ✨</p>
+
+                    <!-- Footer inside last slide -->
+                    <div class="footer-inline">
+                        <p class="footer-text">Made with ehan untuk <strong>Zeze</strong></p>
+                        <p class="footer-emoji">🎂🎉🎈🎊🎁💝</p>
+                        <div class="footer-hearts">
+                            <span class="footer-heart" style="--delay: 0s">💕</span>
+                            <span class="footer-heart" style="--delay: 0.5s">💕</span>
+                            <span class="footer-heart" style="--delay: 1s">💕</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn prev-btn" onclick="goToSlide(3)">⬅ Kembali</button>
+                    <button class="nav-btn restart-btn" onclick="goToSlide(0)">🔄 Dari Awal</button>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Photo Modal -->
+    <div class="modal" id="photo-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <img src="" alt="" class="modal-image" id="modal-image">
+            <p class="modal-caption" id="modal-caption"></p>
+        </div>
+    </div>
+
+    <!-- Background Music: About You - The 1975 -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="music/about-you.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <button id="music-toggle" class="music-toggle" title="Musik On/Off">
+        🎵
+    </button>
+
+    <style>
+        .music-toggle {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ec4899, #a78bfa);
+            color: white;
+            border: none;
+            font-size: 1.4rem;
+            cursor: pointer;
+            z-index: 998;
+            box-shadow: 0 5px 20px rgba(236, 72, 153, 0.4);
+            transition: all 0.3s ease;
+            animation: musicPulse 2s ease-in-out infinite;
+        }
+
+        .music-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        .music-toggle.muted {
+            opacity: 0.5;
+            animation: none;
+        }
+
+        @keyframes musicPulse {
+
+            0%,
+            100% {
+                box-shadow: 0 5px 20px rgba(236, 72, 153, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 5px 30px rgba(236, 72, 153, 0.7);
+            }
+        }
+    </style>
+
+    <script>
+        document.getElementById('music-toggle').addEventListener('click', function () {
+            const audio = document.getElementById('bg-music');
+            if (audio.paused) {
+                audio.play();
+                this.textContent = '🎵';
+                this.classList.remove('muted');
+            } else {
+                audio.pause();
+                this.textContent = '🔇';
+                this.classList.add('muted');
+            }
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
